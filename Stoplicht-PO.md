@@ -9,7 +9,7 @@ We hebben in het grote stoplicht, waarin de buslijnfunctie, de voetgangersfuncti
 Dit is de pinout van ons grote stoplicht. Om het goed door te laten lopen is het stoplicht 1 seconde op groen en daarna op oranje en dan rood. Dit kan wel worden aangepast door heel makkelijk de delay aan te passen. Je kan met de schakelaars onderin weten of er een auto staat of niet. Het systeem weet of er een bus staat als de schakelaar onderin aan staat. Als er een bus staat krijgt deze voorrang en wordt er zo snel mogelijk geschakeld naar de buslijn. Als er op de knop van de voetgangers wordt gedrukt, worden de voetgangers meegenomen in de rotatie. Als de voetgangers aan de beurt zijn, gaat het tikken tot de voetgangers op rood staan. 
 
 ## Voetgangers
-![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-yobama/master/Stoplicht_PO_in/foto's/Voetgangers.png)
+![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-yobama/master/Stoplicht_PO_in/foto's/Voetgangers%20v2.png)
 Dit is de pinout van alleen de voetgangers. De rechter lampjes zijn de voetgangers. Als de schakelaar van de voetgangers aan staat, weet het systeem dat er voetgangers zijn die over willen steken en neemt het stoplicht van de voetgangers mee in de rotatie. 
 
 ## Buslijn
