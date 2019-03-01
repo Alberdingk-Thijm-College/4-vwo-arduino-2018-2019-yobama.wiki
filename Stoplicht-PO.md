@@ -32,3 +32,6 @@ In het plaatje hieronder hebben we de void geschreven en een naam gegeven.
 
 Hier gebruiken we de void. Je kan zien dat dit dus een boel ruimte scheelt en het een stuk overzichtelijker maakt
 ![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-yobama/master/Stoplicht_PO_in/foto's/code/Alles%20voids.png)
+
+Hieronder nog even het basis stoplicht
+![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-yobama/master/Stoplicht_PO_in/foto's/Kruispunt.png)
